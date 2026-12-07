@@ -331,4 +331,4 @@ TSWLatexianTemp*
 ## End of LaTeX gitignore
 
 ## Custom gitignore rules for memoria
-anotaciones.md
+ignore/
